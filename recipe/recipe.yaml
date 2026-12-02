@@ -10,7 +10,7 @@
 schema_version: 1
 
 context:
-  version: "2026.07.2"
+  version: "2026.11.1"
 
 package:
   name: shumlib
@@ -18,7 +18,7 @@ package:
 
 source:
   url: https://github.com/MetOffice/shumlib/archive/refs/tags/${{ version }}.tar.gz
-  sha256: c4c8826ae21ad1371d5737ec8fa614d6a1dc59b880f4e5851f536ca62352d5ed
+  sha256: 5c4ed87978662c3748bbf03eca54aab73e6e1a327e7ecdd2e6f490deb92f2a09
   patches:
     # The 2026.07.2 tarball still declares `VERSION 2026.07.1` in its top-level
     # CMakeLists.txt -- upstream tagged the release without bumping it. CMake
